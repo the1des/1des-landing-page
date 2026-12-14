@@ -1147,7 +1147,8 @@ html.modal-open { scroll-snap-type: none !important; }
 .m-name{ font-weight: 700; font-size: 1.05rem; line-height:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .m-badges{ display:flex; gap:.4rem; flex-wrap:wrap; }
 
-.m-chip-soft{ background: rgba(0,255,225,.18); color:#023; border: none; }
+/* Same colours as the desktop .founder-badge: dark text on solid primary */
+.m-chip-soft{ background: var(--color-primary); color: var(--color-bg); border: none; }
 .m-chip-line{ border:1px solid rgba(0,255,225,.55); background: transparent; color: rgba(0,255,225,.95); }
 
 .m-avatar{ width: 56px; height: 56px; border-radius: 50%; flex-shrink:0; margin-left:.75rem; }
