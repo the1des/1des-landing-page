@@ -1107,6 +1107,10 @@ html.modal-open { scroll-snap-type: none !important; }
   #team .team-mobile  { display: none; }
 }
 
+/* Desktop: room between the mission paragraph and the 'Team' heading
+   (the heading's .mt-xl class has no rule of its own) */
+#team .team-desktop > h4 { margin-top: var(--space-xl); }
+
 /* Background glow kept */
 .team-glow{
   position:absolute; inset:0; pointer-events:none;
