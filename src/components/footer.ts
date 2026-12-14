@@ -68,11 +68,11 @@ export function footerSection(): string {
       </div>
 
       <div class="ft-bottom">
-
         <div class="ft-meta">
-        <span>© 2020–<span id="year">2025</span> 1DES</span>
+          <span>© 2020–<span id="year">2025</span> 1DES</span>
           <span>Barcelona, Spain</span>
         </div>
+        <voidloop-badge class="ft-badge"><a href="https://voidloop.team/">Site built by voidloop</a></voidloop-badge>
       </div>
     </div>
 
@@ -118,6 +118,7 @@ export function footerSection(): string {
 </div>
 
 
+  <script src="/voidloop-badge.js" defer></script>
   <script>
     // Year
     (function(){ const y=document.getElementById('year'); if(y) y.textContent=String(new Date().getFullYear()); })();
