@@ -1466,3 +1466,32 @@ p { line-height: 1.7; }
 
 /* The footer no longer fills a whole screen: it sizes to its content and snaps to the page end */
 .footer.dark-section { height: auto; min-height: 0; display: block; scroll-snap-align: end; }
+
+/* Desktop team section fits short screens (1440x800, 1280x720) instead of
+   running the e-mail link under the footer. The section may grow past 100vh
+   only when its content is taller (e.g. tablets with two card rows); it still
+   snaps to its start, and a snap area taller than the screen scrolls freely. */
+@media (min-width: 768px) {
+  #team.light-section {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding-block: var(--space-md);
+    box-sizing: border-box;
+  }
+  /* Card padding: top stays clear of the absolute Co-founder badge (16px + 28px) */
+  #team .member-card { padding: 3.25rem var(--space-md) 1.75rem; }
+  #team .member-card > p:last-child { margin-bottom: 0; }
+}
+@media (min-width: 768px) and (max-height: 860px) {
+  #team .team-desktop > p:first-child { margin-bottom: var(--space-sm); }
+  #team .team-desktop > h3 { margin-bottom: var(--space-sm); }
+  #team .team-desktop > h3 + p { margin-top: var(--space-sm); }
+  #team .team-desktop > h4 { margin-top: var(--space-lg); }
+  #team .team-desktop > .team-grid + div { margin-top: var(--space-md); }
+}
+@media (min-width: 768px) and (max-height: 760px) {
+  #team.light-section { padding-block: var(--space-sm); }
+  #team .team-desktop > h4 { margin-top: var(--space-md); }
+  #team .member-avatar { width: 72px; height: 72px; }
+}
