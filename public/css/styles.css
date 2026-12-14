@@ -1110,6 +1110,10 @@ html.modal-open { scroll-snap-type: none !important; }
 /* Desktop: room between the mission paragraph and the 'Team' heading
    (the heading's .mt-xl class has no rule of its own) */
 #team .team-desktop > h4 { margin-top: var(--space-xl); }
+/* Desktop: room between the team cards and the 'Want to collaborate or invest?'
+   block (its .mt-xl class has no rule either). Not --space-xl: the section is
+   100vh tall, and 6rem here pushes the e-mail link into the footer at 1440x900 */
+#team .team-desktop > .team-grid + div { margin-top: 3rem; }
 
 /* Background glow kept */
 .team-glow{
